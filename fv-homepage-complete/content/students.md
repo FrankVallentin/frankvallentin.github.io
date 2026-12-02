@@ -6,28 +6,30 @@ archive_date = "2026-10-02"
 
 ## Current
 
-- Marc Christian Zimmermann (postdoc)
-- Karla Leipold (PhD)
-- Andreas Spomer (PhD)
+- Bram Bekker (postdoc)
+- Nikoleta Sevastaki (PhD)
 
 ## Past
 
 ### Postdocs
 
+- Marc Christian Zimmermann
 - Anna Gundert
 - Frederik von Heymann
 - [Eddie Kim](<http://websites.uwlax.edu/ekim/index.html>), TUD
 
 ### abgeschlossene Promotionen
 
-1. Arne Heimendahl – Geometric optimization problems in quantum computation and discrete mathematics: Stabilizer states and lattices (joint supervision with David Gross), 2023
-2. Davi Castro-Silva – Extremal Sets with Forbidden Configurations and the Independence Ratio of Geometric Hypergraphs, 2021
-3. Stefan Krupp – Calculating the EHZ Capacity of Polytopes, 2021
-4. Jan Hendrik Rolfes – Convex Optimization Techniques for Geometric Covering Problems, UoC (joint supervision with Cordian Riener), 2019
-5. Maria Margarethe Dostert – Geometric Packings of Non-Spherical Shapes, UoC, 2017
-6. David de Laat, Moment methods in extremal geometry, TUD, 2016
-7. Philip Evan Bigras DeCorte, The Eigenvalue Method For Extremal Problems on Infinite Vertex-Transitive Graphs, TUD, 2015
-8. [Fernando Mario de Oliveira Filho](<http://www.ime.usp.br/~fmario/>) – New Bounds for Geometric Packing and Coloring via Harmonic Analysis and Optimization, CWI (joint supervision with Lex Schrijver), 2009
+1. Andreas Spomer - Packing regular spherical polygons, 2026
+2. Karla Leipold - Combinatorial Approaches to the EHZ Capacity of Simplices, 2026
+3. Arne Heimendahl – Geometric optimization problems in quantum computation and discrete mathematics: Stabilizer states and lattices (joint supervision with David Gross), 2023
+4. Davi Castro-Silva – Extremal Sets with Forbidden Configurations and the Independence Ratio of Geometric Hypergraphs, 2021
+5. Stefan Krupp – Calculating the EHZ Capacity of Polytopes, 2021
+6. Jan Hendrik Rolfes – Convex Optimization Techniques for Geometric Covering Problems, UoC (joint supervision with Cordian Riener), 2019
+7. Maria Margarethe Dostert – Geometric Packings of Non-Spherical Shapes, UoC, 2017
+8. David de Laat, Moment methods in extremal geometry, TUD, 2016
+9. Philip Evan Bigras DeCorte, The Eigenvalue Method For Extremal Problems on Infinite Vertex-Transitive Graphs, TUD, 2015
+10. [Fernando Mario de Oliveira Filho](<http://www.ime.usp.br/~fmario/>) – New Bounds for Geometric Packing and Coloring via Harmonic Analysis and Optimization, CWI (joint supervision with Lex Schrijver), 2009
 
 ### abgeschlossene Master- und Diplomarbeiten
 
