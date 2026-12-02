@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="hero"><img src="{{ "images/lattice.svg" | relURL }}" width="124" height="124" alt="Hexagonal circle packing"><div><h1>{{ site.Title }}</h1><p class="subtitle">{{ site.Params.position }}</p><p class="affiliation">{{ site.Params.affiliation }}</p><p class="eyebrow">{{ site.Params.tagline }}</p></div></section>
+<div class="contact-layout">
+<div class="home-content prose">{{ .Content }}</div>
+{{ if or .Params.portrait_archive (fileExists "static/images/portrait.jpg") }}
+<figure class="portrait">
+{{ if fileExists "static/images/portrait.jpg" }}
+<img src="{{ "images/portrait.jpg" | relURL }}" alt="Portrait of Frank Vallentin" width="251" height="300">
+{{ else }}
+<img id="archive-portrait" src="{{ .Params.portrait_archive }}" alt="Portrait of Frank Vallentin" width="251" height="300" referrerpolicy="no-referrer">
+<figcaption><a href="{{ .Params.portrait_full }}">Portrait in the Internet Archive</a></figcaption>
+{{ end }}
+</figure>
+{{ end }}
+</div>
+{{ end }}

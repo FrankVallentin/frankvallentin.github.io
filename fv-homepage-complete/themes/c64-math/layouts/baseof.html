@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ site.Language.LanguageCode | default "en" }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
+<script src="{{ "js/mode.js" | relURL }}"></script>
+<link rel="stylesheet" href="{{ "css/c64.css" | relURL }}">
+{{ if or .Params.math site.Params.math }}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>{if(window.renderMathInElement)renderMathInElement(document.querySelector('main'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});});</script>
+{{ end }}
+</head>
+<body><div class="screen">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="top"><a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Params.brand | default site.Title }}</a><button id="mode" type="button" hidden aria-pressed="false">PAPER MODE</button></div>
+<nav aria-label="Main navigation">{{ $current := .RelPermalink }}{{ range site.Menus.main }}<a href="{{ .URL | relURL }}"{{ if eq $current (.URL | relURL) }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}</nav></header>
+<main id="main">{{ block "main" . }}{{ end }}</main>
+<footer><span class="ready">READY. <span class="cursor" aria-hidden="true">▉</span></span><span>{{ site.Params.footer | default "HUGO / OPEN SOURCE" }}</span></footer>
+</div></body></html>

@@ -1,0 +1,1 @@
+{{ define "main" }}<article><p class="eyebrow">{{ .Section | default "Page" }}</p><h1>{{ .Title }}</h1>{{ if not .Date.IsZero }}<p class="meta">{{ .Date.Format "2 January 2006" }}</p>{{ end }}<div class="prose">{{ .Content }}</div></article>{{ end }}

@@ -1,0 +1,8 @@
+/public/
+/resources/_gen/
+.hugo_build.lock
+.venv/
+__pycache__/
+migration-backup/
+wayback-report.json
+hugo.toml.backup

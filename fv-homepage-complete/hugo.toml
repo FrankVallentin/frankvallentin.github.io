@@ -1,0 +1,44 @@
+baseURL = 'https://frankvallentin.github.io/'
+languageCode = 'en'
+title = 'Frank Vallentin'
+theme = 'c64-math'
+[params]
+brand = 'FV / MATHEMATICS'
+position = 'Professor of Mathematics'
+affiliation = 'University of Cologne'
+tagline = 'OPTIMIZATION / GEOMETRY'
+math = true
+footer = 'HUGO / OPEN SOURCE'
+
+
+[[menus.main]]
+name = "Contact"
+url = "/"
+weight = 10
+
+[[menus.main]]
+name = "Curriculum Vitae"
+url = "/cv/"
+weight = 20
+
+[[menus.main]]
+name = "Activities"
+url = "/activities/"
+weight = 30
+
+[[menus.main]]
+name = "Publications"
+url = "/publications/"
+weight = 40
+
+[[menus.main]]
+name = "Students & Postdocs"
+url = "/students/"
+weight = 50
+
+
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+inline = [['$', '$']]
+block = [['$$', '$$']]
